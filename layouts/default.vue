@@ -7,6 +7,9 @@
         <NuxtLink to="/about">About</NuxtLink>
         <NuxtLink to="/blog">Blog</NuxtLink>
       </nav>
+      <div v-if="loggedIn">
+        <button @click="logout">ログアウト</button>
+      </div>
     </header>
 
     <main class="site-main">

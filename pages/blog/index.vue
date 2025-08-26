@@ -3,6 +3,12 @@ definePageMeta({
   layout: 'blog' // ← ココ！このページは blog レイアウトを使う
 })
 import { posts } from '~/data/posts'
+
+const router = useRouter()
+
+onMounted(() => {
+  console.log('Nuxt routes:', router.getRoutes())
+})
 </script>
 
 <template>

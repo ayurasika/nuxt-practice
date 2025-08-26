@@ -6,6 +6,10 @@
         <ul>
           <li><NuxtLink to="/blog">一覧</NuxtLink></li>
           <li><NuxtLink to="/about">About</NuxtLink></li>
+          <li><NuxtLink to="/secret">ひみつのページ</NuxtLink></li>
+          <div v-if="loggedIn">
+            <button @click="logout">ログアウト</button>
+          </div>
         </ul>
       </aside>
   
@@ -15,7 +19,9 @@
       </main>
     </div>
   </template>
-  
+  <script setup lang="ts">
+  const { loggedIn, logout } = useAuth()
+  </script>
   <style scoped>
   .blog-layout {
     display: grid;
